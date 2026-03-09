@@ -1,0 +1,14 @@
+{
+  "train_MAE": 5604.956401497195,
+  "valid_MAE": 7169.323456860806,
+  "train_RMSLE": 0.2717365056209729,
+  "valid_RMSLE": 0.3064719712350749,
+  "train_R2": 0.8656954265826904,
+  "valid_R2": 0.80924622512537,
+  "model_type": "hgb",
+  "n_estimators": null,
+  "sample_rows": 50000,
+  "cat_min_freq": 0.01,
+  "n_train": 50000,
+  "n_valid": 35197
+}

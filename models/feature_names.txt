@@ -1,0 +1,283 @@
+num__SalesID
+num__MachineID
+num__ModelID
+num__datasource
+num__auctioneerID
+num__YearMade
+num__MachineHoursCurrentMeter
+num__saleYear
+num__saleMonth
+num__saleDay
+num__saleDayofweek
+num__saleDayofyear
+cat__UsageBand_High
+cat__UsageBand_Low
+cat__UsageBand_Medium
+cat__UsageBand_missing
+cat__fiModelDesc_140G
+cat__fiModelDesc_310E
+cat__fiModelDesc_310G
+cat__fiModelDesc_416C
+cat__fiModelDesc_580K
+cat__fiModelDesc_infrequent_sklearn
+cat__fiBaseModel_12
+cat__fiBaseModel_140
+cat__fiBaseModel_310
+cat__fiBaseModel_320
+cat__fiBaseModel_330
+cat__fiBaseModel_410
+cat__fiBaseModel_416
+cat__fiBaseModel_544
+cat__fiBaseModel_580
+cat__fiBaseModel_950
+cat__fiBaseModel_966
+cat__fiBaseModel_D3
+cat__fiBaseModel_D4
+cat__fiBaseModel_D5
+cat__fiBaseModel_D6
+cat__fiBaseModel_D8
+cat__fiBaseModel_infrequent_sklearn
+cat__fiSecondaryDesc_A
+cat__fiSecondaryDesc_B
+cat__fiSecondaryDesc_C
+cat__fiSecondaryDesc_D
+cat__fiSecondaryDesc_E
+cat__fiSecondaryDesc_F
+cat__fiSecondaryDesc_G
+cat__fiSecondaryDesc_H
+cat__fiSecondaryDesc_K
+cat__fiSecondaryDesc_L
+cat__fiSecondaryDesc_M
+cat__fiSecondaryDesc_P
+cat__fiSecondaryDesc_missing
+cat__fiSecondaryDesc_infrequent_sklearn
+cat__fiModelSeries_-1
+cat__fiModelSeries_-2
+cat__fiModelSeries_II
+cat__fiModelSeries_III
+cat__fiModelSeries_LC
+cat__fiModelSeries_missing
+cat__fiModelSeries_infrequent_sklearn
+cat__fiModelDescriptor_L
+cat__fiModelDescriptor_LC
+cat__fiModelDescriptor_LGP
+cat__fiModelDescriptor_XL
+cat__fiModelDescriptor_missing
+cat__fiModelDescriptor_infrequent_sklearn
+cat__ProductSize_Compact
+cat__ProductSize_Large
+cat__ProductSize_Large / Medium
+cat__ProductSize_Medium
+cat__ProductSize_Mini
+cat__ProductSize_Small
+cat__ProductSize_missing
+cat__fiProductClassDesc_Backhoe Loader - 0.0 to 14.0 Ft Standard Digging Depth
+cat__fiProductClassDesc_Backhoe Loader - 14.0 to 15.0 Ft Standard Digging Depth
+cat__fiProductClassDesc_Backhoe Loader - 15.0 to 16.0 Ft Standard Digging Depth
+cat__fiProductClassDesc_Backhoe Loader - 16.0 + Ft Standard Digging Depth
+cat__fiProductClassDesc_Hydraulic Excavator, Track - 12.0 to 14.0 Metric Tons
+cat__fiProductClassDesc_Hydraulic Excavator, Track - 14.0 to 16.0 Metric Tons
+cat__fiProductClassDesc_Hydraulic Excavator, Track - 16.0 to 19.0 Metric Tons
+cat__fiProductClassDesc_Hydraulic Excavator, Track - 19.0 to 21.0 Metric Tons
+cat__fiProductClassDesc_Hydraulic Excavator, Track - 2.0 to 3.0 Metric Tons
+cat__fiProductClassDesc_Hydraulic Excavator, Track - 21.0 to 24.0 Metric Tons
+cat__fiProductClassDesc_Hydraulic Excavator, Track - 24.0 to 28.0 Metric Tons
+cat__fiProductClassDesc_Hydraulic Excavator, Track - 28.0 to 33.0 Metric Tons
+cat__fiProductClassDesc_Hydraulic Excavator, Track - 3.0 to 4.0 Metric Tons
+cat__fiProductClassDesc_Hydraulic Excavator, Track - 33.0 to 40.0 Metric Tons
+cat__fiProductClassDesc_Hydraulic Excavator, Track - 40.0 to 50.0 Metric Tons
+cat__fiProductClassDesc_Hydraulic Excavator, Track - 6.0 to 8.0 Metric Tons
+cat__fiProductClassDesc_Motorgrader - 130.0 to 145.0 Horsepower
+cat__fiProductClassDesc_Motorgrader - 145.0 to 170.0 Horsepower
+cat__fiProductClassDesc_Motorgrader - 45.0 to 130.0 Horsepower
+cat__fiProductClassDesc_Skid Steer Loader - 1251.0 to 1351.0 Lb Operating Capacity
+cat__fiProductClassDesc_Skid Steer Loader - 1351.0 to 1601.0 Lb Operating Capacity
+cat__fiProductClassDesc_Skid Steer Loader - 1601.0 to 1751.0 Lb Operating Capacity
+cat__fiProductClassDesc_Skid Steer Loader - 1751.0 to 2201.0 Lb Operating Capacity
+cat__fiProductClassDesc_Skid Steer Loader - 2201.0 to 2701.0 Lb Operating Capacity
+cat__fiProductClassDesc_Track Type Tractor, Dozer - 105.0 to 130.0 Horsepower
+cat__fiProductClassDesc_Track Type Tractor, Dozer - 130.0 to 160.0 Horsepower
+cat__fiProductClassDesc_Track Type Tractor, Dozer - 160.0 to 190.0 Horsepower
+cat__fiProductClassDesc_Track Type Tractor, Dozer - 190.0 to 260.0 Horsepower
+cat__fiProductClassDesc_Track Type Tractor, Dozer - 20.0 to 75.0 Horsepower
+cat__fiProductClassDesc_Track Type Tractor, Dozer - 260.0 + Horsepower
+cat__fiProductClassDesc_Track Type Tractor, Dozer - 75.0 to 85.0 Horsepower
+cat__fiProductClassDesc_Track Type Tractor, Dozer - 85.0 to 105.0 Horsepower
+cat__fiProductClassDesc_Wheel Loader - 100.0 to 110.0 Horsepower
+cat__fiProductClassDesc_Wheel Loader - 120.0 to 135.0 Horsepower
+cat__fiProductClassDesc_Wheel Loader - 135.0 to 150.0 Horsepower
+cat__fiProductClassDesc_Wheel Loader - 150.0 to 175.0 Horsepower
+cat__fiProductClassDesc_Wheel Loader - 175.0 to 200.0 Horsepower
+cat__fiProductClassDesc_Wheel Loader - 275.0 to 350.0 Horsepower
+cat__fiProductClassDesc_Wheel Loader - 60.0 to 80.0 Horsepower
+cat__fiProductClassDesc_infrequent_sklearn
+cat__state_Alabama
+cat__state_Arizona
+cat__state_Arkansas
+cat__state_California
+cat__state_Colorado
+cat__state_Connecticut
+cat__state_Florida
+cat__state_Georgia
+cat__state_Illinois
+cat__state_Indiana
+cat__state_Kentucky
+cat__state_Louisiana
+cat__state_Maine
+cat__state_Maryland
+cat__state_Minnesota
+cat__state_Mississippi
+cat__state_Missouri
+cat__state_Nevada
+cat__state_New Jersey
+cat__state_New York
+cat__state_North Carolina
+cat__state_Ohio
+cat__state_Pennsylvania
+cat__state_South Carolina
+cat__state_Tennessee
+cat__state_Texas
+cat__state_Washington
+cat__state_infrequent_sklearn
+cat__ProductGroup_BL
+cat__ProductGroup_MG
+cat__ProductGroup_SSL
+cat__ProductGroup_TEX
+cat__ProductGroup_TTT
+cat__ProductGroup_WL
+cat__ProductGroupDesc_Backhoe Loaders
+cat__ProductGroupDesc_Motor Graders
+cat__ProductGroupDesc_Skid Steer Loaders
+cat__ProductGroupDesc_Track Excavators
+cat__ProductGroupDesc_Track Type Tractors
+cat__ProductGroupDesc_Wheel Loader
+cat__Drive_System_Four Wheel Drive
+cat__Drive_System_No
+cat__Drive_System_Two Wheel Drive
+cat__Drive_System_missing
+cat__Drive_System_infrequent_sklearn
+cat__Enclosure_EROPS
+cat__Enclosure_EROPS w AC
+cat__Enclosure_OROPS
+cat__Enclosure_infrequent_sklearn
+cat__Forks_None or Unspecified
+cat__Forks_Yes
+cat__Forks_missing
+cat__Pad_Type_None or Unspecified
+cat__Pad_Type_Reversible
+cat__Pad_Type_missing
+cat__Pad_Type_infrequent_sklearn
+cat__Ride_Control_No
+cat__Ride_Control_None or Unspecified
+cat__Ride_Control_Yes
+cat__Ride_Control_missing
+cat__Stick_Extended
+cat__Stick_Standard
+cat__Stick_missing
+cat__Transmission_None or Unspecified
+cat__Transmission_Powershift
+cat__Transmission_Powershuttle
+cat__Transmission_Standard
+cat__Transmission_missing
+cat__Transmission_infrequent_sklearn
+cat__Turbocharged_None or Unspecified
+cat__Turbocharged_Yes
+cat__Turbocharged_missing
+cat__Blade_Extension_None or Unspecified
+cat__Blade_Extension_missing
+cat__Blade_Extension_infrequent_sklearn
+cat__Blade_Width_12'
+cat__Blade_Width_14'
+cat__Blade_Width_None or Unspecified
+cat__Blade_Width_missing
+cat__Blade_Width_infrequent_sklearn
+cat__Enclosure_Type_None or Unspecified
+cat__Enclosure_Type_missing
+cat__Enclosure_Type_infrequent_sklearn
+cat__Engine_Horsepower_No
+cat__Engine_Horsepower_missing
+cat__Engine_Horsepower_infrequent_sklearn
+cat__Hydraulics_2 Valve
+cat__Hydraulics_3 Valve
+cat__Hydraulics_Auxiliary
+cat__Hydraulics_Base + 1 Function
+cat__Hydraulics_Standard
+cat__Hydraulics_missing
+cat__Hydraulics_infrequent_sklearn
+cat__Pushblock_None or Unspecified
+cat__Pushblock_Yes
+cat__Pushblock_missing
+cat__Ripper_Multi Shank
+cat__Ripper_None or Unspecified
+cat__Ripper_Single Shank
+cat__Ripper_Yes
+cat__Ripper_missing
+cat__Scarifier_None or Unspecified
+cat__Scarifier_Yes
+cat__Scarifier_missing
+cat__Tip_Control_None or Unspecified
+cat__Tip_Control_Sideshift & Tip
+cat__Tip_Control_missing
+cat__Tip_Control_infrequent_sklearn
+cat__Tire_Size_14"
+cat__Tire_Size_17.5
+cat__Tire_Size_20.5
+cat__Tire_Size_23.5
+cat__Tire_Size_26.5
+cat__Tire_Size_None or Unspecified
+cat__Tire_Size_missing
+cat__Tire_Size_infrequent_sklearn
+cat__Coupler_Hydraulic
+cat__Coupler_Manual
+cat__Coupler_None or Unspecified
+cat__Coupler_missing
+cat__Coupler_System_None or Unspecified
+cat__Coupler_System_missing
+cat__Coupler_System_infrequent_sklearn
+cat__Grouser_Tracks_None or Unspecified
+cat__Grouser_Tracks_missing
+cat__Grouser_Tracks_infrequent_sklearn
+cat__Hydraulics_Flow_Standard
+cat__Hydraulics_Flow_missing
+cat__Hydraulics_Flow_infrequent_sklearn
+cat__Track_Type_Rubber
+cat__Track_Type_Steel
+cat__Track_Type_missing
+cat__Undercarriage_Pad_Width_32 inch
+cat__Undercarriage_Pad_Width_None or Unspecified
+cat__Undercarriage_Pad_Width_missing
+cat__Undercarriage_Pad_Width_infrequent_sklearn
+cat__Stick_Length_9' 6"
+cat__Stick_Length_None or Unspecified
+cat__Stick_Length_missing
+cat__Stick_Length_infrequent_sklearn
+cat__Thumb_Hydraulic
+cat__Thumb_Manual
+cat__Thumb_None or Unspecified
+cat__Thumb_missing
+cat__Pattern_Changer_None or Unspecified
+cat__Pattern_Changer_Yes
+cat__Pattern_Changer_missing
+cat__Pattern_Changer_infrequent_sklearn
+cat__Grouser_Type_Double
+cat__Grouser_Type_Triple
+cat__Grouser_Type_missing
+cat__Backhoe_Mounting_None or Unspecified
+cat__Backhoe_Mounting_missing
+cat__Backhoe_Mounting_infrequent_sklearn
+cat__Blade_Type_None or Unspecified
+cat__Blade_Type_PAT
+cat__Blade_Type_Semi U
+cat__Blade_Type_Straight
+cat__Blade_Type_missing
+cat__Blade_Type_infrequent_sklearn
+cat__Travel_Controls_Differential Steer
+cat__Travel_Controls_None or Unspecified
+cat__Travel_Controls_missing
+cat__Travel_Controls_infrequent_sklearn
+cat__Differential_Type_Standard
+cat__Differential_Type_missing
+cat__Differential_Type_infrequent_sklearn
+cat__Steering_Controls_Conventional
+cat__Steering_Controls_missing
+cat__Steering_Controls_infrequent_sklearn
