@@ -9,3 +9,4 @@ outputs/
 *.pkl
 *.joblib
 !.models/*.joblib
+!models/*.joblib
